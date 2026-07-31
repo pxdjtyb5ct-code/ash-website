@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ai Sha G. Unabia - Personal Website</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:linear-gradient(135deg,#ffe8f1,#ffd6e7,#ffc2dc);
+    color:#555;
+}
+
+/* HEADER */
+
+header{
+    background:#ff78ad;
+    color:white;
+    text-align:center;
+    padding:60px 20px;
+    box-shadow:0 5px 20px rgba(255,105,180,.25);
+}
+
+header h1{
+    font-size:52px;
+    margin-bottom:10px;
+}
+
+header p{
+    font-size:18px;
+}
+
+/* NAVIGATION */
+
+nav{
+    background:white;
+    padding:15px;
+    text-align:center;
+    box-shadow:0 3px 10px rgba(0,0,0,.08);
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+nav a{
+    text-decoration:none;
+    color:#ff5f9d;
+    margin:0 18px;
+    font-weight:600;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#d63384;
+}
+
+/* SECTION */
+
+section{
+    width:90%;
+    max-width:1100px;
+    margin:40px auto;
+}
+
+/* CARD */
+
+.card{
+    background:white;
+    padding:35px;
+    border-radius:22px;
+    box-shadow:0 8px 20px rgba(255,105,180,.15);
+}
+
+/* PROFILE */
+
+.profile{
+    text-align:center;
+}
+
+.profile img{
+    width:190px;
+    height:190px;
+    border-radius:50%;
+    object-fit:cover;
+    border:6px solid #ff78ad;
+    margin-bottom:20px;
+}
+
+.profile h2{
+    color:#ff5f9d;
+    margin-bottom:15px;
+}
+
+.profile p{
+    max-width:700px;
+    margin:auto;
+    line-height:1.8;
+}
+
+/* HOBBIES */
+
+.profile ul{
+    display:inline-block;
+    text-align:left;
+    margin-top:20px;
+    line-height:2;
+}
+
+/* BUTTONS */
+
+.buttons{
+    margin-top:30px;
+}
+
+.btn{
+    display:inline-block;
+    margin:10px;
+    padding:14px 28px;
+    background:#ff78ad;
+    color:white;
+    text-decoration:none;
+    border-radius:40px;
+    transition:.3s;
+    font-weight:600;
+}
+
+.btn:hover{
+    background:#ff4d94;
+}
+
+/* SCHOOL STORY */
+
+.school{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:35px;
+    align-items:center;
+}
+
+.school img{
+    width:100%;
+    border-radius:18px;
+    box-shadow:0 6px 15px rgba(0,0,0,.15);
+}
+
+.school h2{
+    color:#ff5f9d;
+    margin-bottom:15px;
+}
+
+.school p{
+    line-height:1.8;
+}
+
+.school ul,
+.school ol{
+    margin-left:25px;
+    line-height:1.9;
+}
+
+@media(max-width:768px){
+
+.school{
+    grid-template-columns:1fr;
+}
+
+header h1{
+    font-size:36px;
+}
+
+nav a{
+    display:block;
+    margin:10px 0;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>Ai Sha G. Unabia</h1>
+
+<p>Student | Web Design Learner | Math Lover</p>
+
+</header>
+
+<nav>
+
+<a href="#about">About Me</a>
+<a href="#school">School Story</a>
+<a href="#video">Video</a>
+<a href="#interests">Interests</a>
+<a href="#gallery">Gallery</a>
+<a href="folder.html">Folder</a>
+
+</nav>
+
+<!-- ABOUT -->
+
+<section id="about" class="card profile">
+
+<img src="photo/ash.jpeg" alt="Ai Sha">
+
+<h2>About Me</h2>
+
+<p>
+Hello! My name is Ai Sha G. Unabia. I am a student who enjoys
+learning web design, solving mathematics problems, listening to
+music, and watching movies. I love exploring new technology and
+improving my skills every day.
+</p>
+
+<h3 style="margin-top:30px;color:#ff5f9d;">My Hobbies</h3>
+
+<ul>
+<li>Sleeping</li>
+<li>Watching Movies</li>
+<li>Listening to Music</li>
+</ul>
+
+<div class="buttons">
+
+<a href="https://www.spotify.com" target="_blank" class="btn">
+Visit Spotify
+</a>
+
+</div>
+
+</section>
+
+<!-- SCHOOL STORY -->
+
+<section id="school" class="card">
+
+<div class="school">
+
+<div>
+
+<img src="photo/ground.jpeg" alt="School">
+
+</div>
+
+<div>
+
+<h2>My School Story</h2>
+
+<p>
+This photo reminds me of the wonderful memories I created in school.
+Every day is an opportunity to learn, grow, and become a better
+student. The peaceful surroundings inspire me to work hard and
+achieve my goals.
+</p>
+
+<br>
+
+<h3>What I See</h3>
+
+<ol>
+<li>Blue pillars</li>
+<li>Green trees</li>
+<li>School buildings</li>
+<li>Blue sky</li>
+</ol>
+
+<br>
+
+<ul>
+<li>Plants</li>
+<li>Walkway</li>
+<li>Open field</li>
+<li>Fresh environment</li>
+</ul>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- CONTINUE WITH PART 2 -->
+
+<!-- VIDEO -->
+
+<section id="video" class="card">
+
+<h2 style="text-align:center;color:#ff5f9d;margin-bottom:30px;">
+My Video
+</h2>
+
+<div class="video-container">
+
+<video controls>
+    <source src="video/bukidnon.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+</video>
+
+</div>
+
+</section>
+
+<!-- INTERESTS -->
+
+<section id="interests">
+
+<h2 class="section-title">
+My Interests
+</h2>
+
+<div class="cards">
+
+<div class="skill">
+<h3>Graphic Design</h3>
+<p>
+Creating posters, banners, invitations, and creative digital designs.
+</p>
+</div>
+
+<div class="skill">
+<h3>Web Design</h3>
+<p>
+Designing beautiful and responsive websites using HTML and CSS.
+</p>
+</div>
+
+<div class="skill">
+<h3>Programming</h3>
+<p>
+Learning programming languages and creating simple applications.
+</p>
+</div>
+
+<div class="skill">
+<h3>Technology</h3>
+<p>
+Exploring new software, gadgets, and modern technology.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- GALLERY -->
+
+<section id="gallery" class="card">
+
+<h2 style="text-align:center;color:#ff5f9d;margin-bottom:30px;">
+My Gallery
+</h2>
+
+<div class="gallery">
+
+<img src="gallery/image1.jpg" alt="Image 1">
+
+<img src="gallery/image2.jpg" alt="Image 2">
+
+<img src="gallery/image3.jpg" alt="Image 3">
+
+<img src="gallery/image4.jpg" alt="Image 4">
+
+</div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section class="card contact">
+
+<h2>Contact Information</h2>
+
+<p><strong>Name:</strong> Ai Sha G. Unabia</p>
+
+<p><strong>Email:</strong> youremail@example.com</p>
+
+<p><strong>School:</strong> Your School Name</p>
+
+<p><strong>Course:</strong> ICT Student</p>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+<p>&copy; 2026 Ai Sha G. Unabia. All Rights Reserved.</p>
+
+</footer>
+
+</body>
+</html>
